@@ -1,0 +1,24 @@
+/* ==========================================================
+   Tailwind CSS v4 Entry File
+   Imported by: src/main.jsx
+   Connected via: vite.config.js (@tailwindcss/vite)
+   ========================================================== */
+
+@import "tailwindcss";
+
+/* Enables dark:* utilities when <html data-theme="dark"> is set */
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@layer base {
+    :root {
+        color-scheme: light;
+    }
+
+    :root[data-theme="dark"] {
+        color-scheme: dark;
+    }
+
+    body {
+        @apply min-h-screen bg-slate-100 text-slate-900 antialiased transition-colors duration-200 dark:bg-slate-900 dark:text-slate-100;
+    }
+}
